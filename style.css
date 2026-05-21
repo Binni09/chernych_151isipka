@@ -1,0 +1,166 @@
+/* ОСНОВНОЙ СЛАЙДЕР — БОЛЬШОЙ */
+        .swiper {
+            width: 1200px;      /* Ширина */
+            height: 700px;      /* Высота */
+            margin: 30px auto;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        
+        /* ФОТО ЗАПОЛНЯЮТ ВЕСЬ СЛАЙД */
+        .swiper-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;  /* Фото растягивается, но не искажается */
+            display: block;
+        }
+        
+        /* УВЕЛИЧЕННЫЕ СТРЕЛКИ */
+        .swiper-button-prev,
+        .swiper-button-next {
+            width: 50px;
+            height: 50px;
+            background: rgba(0,0,0,0.6);
+            border-radius: 50%;
+        }
+        
+        .swiper-button-prev:after,
+        .swiper-button-next:after {
+            font-size: 24px;
+            color: white;
+        }
+        
+        /* КРУПНЫЕ ТОЧКИ ПАГИНАЦИИ */
+        .swiper-pagination-bullet {
+            width: 12px;
+            height: 12px;
+        }
+        /* 🎨 НАСТРОЙКИ ТЕМ */
+        :root, [data-theme="dark"] {
+            --bg-body: #121212;
+            --bg-card: #1E1E1E;
+            --text-main: #FFFFFF;
+            --text-muted: #B0B0B0;
+            --gold: #FFD700;
+            --border-color: #333;
+            --btn-bg: #333;
+            --btn-text: #fff;
+        }
+
+        [data-theme="light"] {
+            --bg-body: #F5F5F5;
+            --bg-card: #FFFFFF;
+            --text-main: #121212;
+            --text-muted: #555555;
+            --gold: #D4AF37;
+            --border-color: #DDD;
+            --btn-bg: #e8e8ed;
+            --btn-text: #111;
+        }
+
+        /* 🧱 БАЗА */
+        * { margin: 0; padding: 0; box-sizing: border-box; transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease; }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.5;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--bg-card);
+            padding: 30px;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+        }
+
+        h1 {
+            text-align: center;
+            color: var(--gold);
+            border-bottom: 2px solid var(--gold);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: var(--text-main);
+            margin-top: 30px;
+            border-left: 5px solid var(--gold);
+            padding-left: 10px;
+        }
+
+        h3 { margin-bottom: 5px; color: var(--text-main); }
+        p { margin-bottom: 15px; color: var(--text-muted); }
+        a { color: var(--gold); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        ul { list-style-type: disc; padding-left: 20px; color: var(--text-muted); }
+        li { margin-bottom: 5px; }
+
+        /* Меню */
+        .menu {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 10px;
+            background: var(--bg-body);
+            border-radius: 5px;
+        }
+        .menu a { margin: 0 10px; color: var(--text-main); }
+
+        /* Кнопка темы */
+        #theme-toggle {
+            float: right;
+            padding: 8px 16px;
+            background-color: var(--btn-bg);
+            color: var(--btn-text);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        #theme-toggle:hover { opacity: 0.8; }
+
+        /* Участники */
+        .member-block {
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+
+        /* Фото/аватар */
+        .member-img {
+            float: right;
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-left: 20px;
+            margin-bottom: 10px;
+            background-color: var(--gold);
+            border: 2px solid var(--text-main);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #000;
+            font-size: 20px;
+        }
+
+        .footer {
+            margin-top: 50px;
+            text-align: center;
+            font-size: 12px;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            padding-top: 10px;
+        }
+
+        @media (max-width: 600px) {
+            .member-img { float: none; margin: 0 auto 10px; }
+            #theme-toggle { float: none; display: block; margin: 0 auto 10px; }
+        }
