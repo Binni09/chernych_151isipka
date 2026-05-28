@@ -1,5 +1,4 @@
-/* ОСНОВНОЙ СЛАЙДЕР — БОЛЬШОЙ */
-        .swiper {
+.swiper {
             width: 1200px;      /* Ширина */
             height: 700px;      /* Высота */
             margin: 30px auto;
@@ -7,15 +6,12 @@
             box-shadow: 0 10px 30px rgba(0,0,0,0.3);
         }
         
-        /* ФОТО ЗАПОЛНЯЮТ ВЕСЬ СЛАЙД */
         .swiper-slide img {
             width: 100%;
             height: 100%;
             object-fit: cover;  /* Фото растягивается, но не искажается */
             display: block;
         }
-        
-        /* УВЕЛИЧЕННЫЕ СТРЕЛКИ */
         .swiper-button-prev,
         .swiper-button-next {
             width: 50px;
@@ -30,12 +26,10 @@
             color: white;
         }
         
-        /* КРУПНЫЕ ТОЧКИ ПАГИНАЦИИ */
         .swiper-pagination-bullet {
             width: 12px;
             height: 12px;
         }
-        /* 🎨 НАСТРОЙКИ ТЕМ */
         :root, [data-theme="dark"] {
             --bg-body: #121212;
             --bg-card: #1E1E1E;
@@ -57,8 +51,6 @@
             --btn-bg: #e8e8ed;
             --btn-text: #111;
         }
-
-        /* 🧱 БАЗА */
         * { margin: 0; padding: 0; box-sizing: border-box; transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease; }
 
         body {
@@ -100,7 +92,6 @@
         ul { list-style-type: disc; padding-left: 20px; color: var(--text-muted); }
         li { margin-bottom: 5px; }
 
-        /* Меню */
         .menu {
             text-align: center;
             margin-bottom: 30px;
@@ -110,7 +101,6 @@
         }
         .menu a { margin: 0 10px; color: var(--text-main); }
 
-        /* Кнопка темы */
         #theme-toggle {
             float: right;
             padding: 8px 16px;
@@ -124,7 +114,6 @@
         }
         #theme-toggle:hover { opacity: 0.8; }
 
-        /* Участники */
         .member-block {
             border-bottom: 1px solid var(--border-color);
             padding-bottom: 20px;
@@ -132,7 +121,6 @@
             overflow: hidden;
         }
 
-        /* Фото/аватар */
         .member-img {
             float: right;
             width: 100px;
